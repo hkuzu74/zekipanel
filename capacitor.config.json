@@ -1,0 +1,6 @@
+{
+  "appId": "com.hasan.zekipanel",
+  "appName": "Zeki Panel",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

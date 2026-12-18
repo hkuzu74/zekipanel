@@ -1,0 +1,24 @@
+*{box-sizing:border-box} :root{color-scheme:dark;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:#080e19;color:#eef4ff}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 85% 0%,#1c3152 0,transparent 34%),#080e19}
+.app{width:min(100%,620px);margin:auto;padding:22px 17px 18px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:7px 0 20px}
+.eyebrow,.section-head>span,.section-head div>span{font-size:10px;letter-spacing:1.6px;color:#8fa8cb;font-weight:800}
+h1{font-size:27px;margin:4px 0 0;letter-spacing:-.7px}.network{display:flex;align-items:center;gap:7px;font-size:11px;color:#b8c8df;text-align:right}
+.net-dot{width:9px;height:9px;border-radius:50%;background:#f0b44c;box-shadow:0 0 12px currentColor;flex:none}
+.network.online .net-dot{background:#37d99a}.network.offline .net-dot{background:#ff687d}
+.clock-card,.market-card{background:linear-gradient(145deg,rgba(24,39,62,.97),rgba(13,23,39,.97));border:1px solid #263b59;border-radius:22px;padding:19px;margin-bottom:15px;box-shadow:0 16px 35px #0003}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.small-button{border:1px solid #45648b;border-radius:20px;padding:8px 12px;background:#1b304d;color:#dceaff;font-size:11px;font-weight:700}
+.digital-clock{font-variant-numeric:tabular-nums;font-size:clamp(48px,14vw,76px);font-weight:750;letter-spacing:-3px;text-align:center;padding:23px 0 9px;color:#f4f8ff}
+.date-line{text-align:center;color:#9eb2ce;font-size:13px}
+.hint{text-align:center;color:#7187a5;font-size:10px;margin-top:14px}
+.analog-clock{width:220px;height:220px;border:7px solid #5d789c;border-radius:50%;margin:16px auto 17px;position:relative;background:radial-gradient(circle,#152943,#0c1728);box-shadow:inset 0 0 22px #0008,0 0 24px #152b49}
+.analog-clock[hidden]{display:none}.hand{position:absolute;left:50%;bottom:50%;transform-origin:50% 100%;border-radius:9px;z-index:2}
+.hour{height:58px;width:6px;background:#eaf2ff}.minute{height:78px;width:4px;background:#8fc5ff}.second{height:86px;width:2px;background:#ff8c79}
+.clock-pin{position:absolute;width:12px;height:12px;background:#fff;border-radius:50%;left:calc(50% - 6px);top:calc(50% - 6px);z-index:3}
+.number{position:absolute;color:#d9e7fa;font-weight:800;font-size:13px}.n12{top:11px;left:calc(50% - 5px)}.n3{right:13px;top:calc(50% - 8px)}.n6{bottom:10px;left:calc(50% - 4px)}.n9{left:13px;top:calc(50% - 8px)}
+h2{font-size:19px;margin:4px 0 0}.status-pill{font-size:9px;color:#f4c979;background:#49391f;padding:7px 9px;border-radius:20px}
+.market-notice{font-size:11px;line-height:1.5;color:#a8bad3;background:#101e31;border:1px solid #263d5d;padding:11px;border-radius:12px;margin:16px 0 7px}
+.market-row{display:flex;justify-content:space-between;align-items:center;padding:13px 3px;border-bottom:1px solid #26364d}.market-row:last-child{border:0}.market-row b{font-size:14px}.market-row small{display:block;color:#8298b7;font-size:10px;margin-top:3px}.market-row strong{font-size:18px;color:#dbe8fb}
+footer{text-align:center;color:#8298b7;font-size:11px;letter-spacing:1.2px;padding:13px 0 4px;font-weight:800}
+@media(min-width:520px){.app{padding-top:30px}.clock-card,.market-card{padding:23px}}

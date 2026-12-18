@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1220">
+  <title>Zeki Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">KİŞİSEL KONTROL PANELİ</div>
+        <h1>Zeki Panel</h1>
+      </div>
+      <div class="network" id="network">
+        <span class="net-dot"></span>
+        <span id="networkText">Bağlantı kontrol ediliyor…</span>
+      </div>
+    </header>
+
+    <section class="clock-card">
+      <div class="section-head">
+        <span>SAAT</span>
+        <button class="small-button" id="clockToggle" type="button">Analog saate geç</button>
+      </div>
+      <div id="digitalClock" class="digital-clock">--:--:--</div>
+      <div id="analogClock" class="analog-clock" aria-label="Analog saat" hidden>
+        <div class="hand hour" id="hourHand"></div>
+        <div class="hand minute" id="minuteHand"></div>
+        <div class="hand second" id="secondHand"></div>
+        <div class="clock-pin"></div>
+        <span class="number n12">12</span><span class="number n3">3</span>
+        <span class="number n6">6</span><span class="number n9">9</span>
+      </div>
+      <div class="date-line" id="dateLine"></div>
+      <div class="hint">Saat alanına veya düğmeye dokunarak görünümü değiştir.</div>
+    </section>
+
+    <section class="market-card">
+      <div class="section-head">
+        <div>
+          <span>PIYASA TAKİBİ</span>
+          <h2>Takip listen</h2>
+        </div>
+        <span class="status-pill" id="marketStatus">Veri kaynağı bekleniyor</span>
+      </div>
+      <div class="market-notice">
+        Canlı fiyatlar henüz bir piyasa veri servisine bağlanmadı. Bu nedenle ekranda gerçek zamanlı fiyat gösterilmez.
+      </div>
+      <div class="market-row"><div><b>USD / TRY</b><small>Amerikan doları</small></div><strong>—</strong></div>
+      <div class="market-row"><div><b>EUR / TRY</b><small>Euro</small></div><strong>—</strong></div>
+      <div class="market-row"><div><b>Gram Altın</b><small>TL / gram</small></div><strong>—</strong></div>
+      <div class="market-row"><div><b>Bitcoin</b><small>BTC / USD</small></div><strong>—</strong></div>
+    </section>
+
+    <footer>Powered by Hasan</footer>
+  </main>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
