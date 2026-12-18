@@ -26,7 +26,7 @@ jobs:
           java-version: 17
 
       - name: Android SDK kur
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4.0.4
 
       - name: Paketleri yükle
         run: npm install
